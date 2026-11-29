@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceAI - Face & Hand Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>FaceAI Dashboard</h1>
+        <p>Real-Time Face & Hand Detection System</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Faces Detected</h3>
+                <h2 id="faceCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Hands Detected</h3>
+                <h2 id="handCount">0</h2>
+            </div>
+        </div>
+
+        <div class="camera-box">
+            <video id="video" autoplay playsinline muted></video>
+            <canvas id="canvas" hidden></canvas>
+            <img id="result" alt="Detection Result">
+
+            <div id="placeholder">
+                <h2>Camera is Offline</h2>
+                <p>Click Start Camera to begin detection</p>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="startBtn">Start Camera</button>
+            <button id="stopBtn" disabled>Stop Camera</button>
+        </div>
+
+        <p>Status: <span id="status">OFFLINE</span></p>
+
+        <p class="info">
+            Face Detection + Hand Detection + 21 Hand Landmarks
+        </p>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
